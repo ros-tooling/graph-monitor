@@ -1,8 +1,8 @@
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Changelog for package rmw_stats_shim
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Forthcoming
------------
+0.3.2 (2026-11-02)
+------------------
 * fix(rmw_stats_shim): populate TopicStatistic min and max (`#79 <https://github.com/ros-tooling/graph-monitor/issues/79>`_)
   Fixes `#78 <https://github.com/ros-tooling/graph-monitor/issues/78>`_.
   `EndpointStatistics::periodMsg()` and `ageMsg()` set only `mean`, so

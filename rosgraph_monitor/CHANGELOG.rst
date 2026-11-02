@@ -2,8 +2,8 @@
 Changelog for package rosgraph_monitor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.3.2 (2026-11-02)
+------------------
 * docs: add generated parameter documentation page (`#77 <https://github.com/ros-tooling/graph-monitor/issues/77>`_)
 * Contributors: Ravisankar
 
